@@ -97,7 +97,7 @@ Final Reports
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/wes-variant-interpretation-agent.git
+git clone [https://github.com/mjnaderi77/wesvaragent.git]
 cd wes-variant-interpretation-agent
 ```
 
