@@ -1,0 +1,12 @@
+##fileformat=VCFv4.2
+##contig=<ID=1>
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total depth">
+##FILTER=<ID=LowQual,Description="Low quality">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE_01
+1	100000	.	A	G	99	PASS	DP=120	GT:AD:DP	0/1:78,42:120
+1	200000	.	C	T	85	PASS	DP=95	GT:AD:DP	1/1:0,95:95
+1	300000	.	G	A	12	LowQual	DP=8	GT:AD:DP	0/1:5,3:8
+1	400000	.	T	C	70	PASS	DP=60	GT:AD:DP	0/1:35,25:60

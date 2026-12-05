@@ -1,0 +1,92 @@
+[
+    {
+        "timestamp": "2026-12-05T05:52:23.248869+00:00",
+        "step": "INIT",
+        "decision": "AlphaGenome disabled",
+        "reason": "module not found or ALPHAGENOME_API_KEY missing"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:23.248924+00:00",
+        "step": "INIT",
+        "decision": "ClinicalImpactEngine disabled",
+        "reason": "GEMINI_API_KEY is not set"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:23.249118+00:00",
+        "step": "START",
+        "decision": "WES Variant Agent started",
+        "reason": "data/input/sample.vcf"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:23.249313+00:00",
+        "step": "QC",
+        "decision": "Running quality control",
+        "reason": "data/input/sample.vcf"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:23.249325+00:00",
+        "step": "ERROR",
+        "decision": "QC failed",
+        "reason": "VariantQC has neither run_qc nor run method"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:23.249391+00:00",
+        "step": "ACT",
+        "decision": "Running vep.annotate_vcf",
+        "reason": ""
+    },
+    {
+        "timestamp": "2026-12-05T05:52:33.115309+00:00",
+        "step": "OBSERVE",
+        "decision": "vep completed",
+        "reason": "Output → data/output/vep_annotation.json"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:33.117944+00:00",
+        "step": "PLAN",
+        "decision": "Tool selection completed",
+        "reason": "Consequences: ['downstream_gene_variant', 'intron_variant', 'non_coding_transcript_exon_variant', 'non_coding_transcript_variant', 'regulatory_region_variant', 'upstream_gene_variant']"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:33.117975+00:00",
+        "step": "PLAN",
+        "decision": "Selected tools",
+        "reason": "['gnomad', 'clinvar']"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:33.118086+00:00",
+        "step": "ACT",
+        "decision": "Running gnomad.run",
+        "reason": ""
+    },
+    {
+        "timestamp": "2026-12-05T05:52:40.633999+00:00",
+        "step": "OBSERVE",
+        "decision": "gnomad completed",
+        "reason": "Output → data/output/gnomad_results.json"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:40.634553+00:00",
+        "step": "ACT",
+        "decision": "Running clinvar.run",
+        "reason": ""
+    },
+    {
+        "timestamp": "2026-12-05T05:52:49.286039+00:00",
+        "step": "OBSERVE",
+        "decision": "clinvar completed",
+        "reason": "Output → data/output/clinvar_results.json"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:49.286107+00:00",
+        "step": "REFLECT",
+        "decision": "Evidence review completed",
+        "reason": "3 observations"
+    },
+    {
+        "timestamp": "2026-12-05T05:52:49.286128+00:00",
+        "step": "SCORE",
+        "decision": "Clinical interpretation skipped",
+        "reason": "Gemini engine or VEP result unavailable"
+    }
+]

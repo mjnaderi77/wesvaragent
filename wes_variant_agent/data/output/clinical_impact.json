@@ -1,0 +1,11 @@
+{
+    "engine": "Clinical Impact Engine",
+    "provider": "Google Gemini",
+    "model": "gemini-2.5-flash",
+    "input_file": "data/output/vep_annotation.json",
+    "total_variants": 0,
+    "successful_interpretations": 0,
+    "failed_interpretations": 0,
+    "clinical_disclaimer": "AI-generated evidence interpretation only. Not a diagnosis and not an ACMG/AMP classification. Requires review by a qualified clinical genetics professional.",
+    "results": []
+}
